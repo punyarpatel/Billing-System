@@ -1,0 +1,13 @@
+RETAIL SHOP
+Invoice ID: INV_20251029_222959_66462BDF
+Date: 2025-10-29 22:29:59
+----------------------------------------
+Code     Name                 Qty     Unit     Total
+P1004    Highlighter (Set)      2    40.00     80.00
+----------------------------------------
+Subtotal: 80.00
+Discount: 0.00
+Tax: 9.60
+Grand Total: 89.60
+----------------------------------------
+Thank you for shopping!

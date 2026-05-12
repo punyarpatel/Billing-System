@@ -1,0 +1,10 @@
+InvoiceID,INV_20251029_221458_57EA8CB4
+Date,2025-10-29 22:14:58
+
+Code,Name,Qty,UnitPrice,Subtotal
+P1007,Fevicol,9,10.00,90.00
+
+Subtotal,90.00
+Discount,9.00
+Tax,4.05
+GrandTotal,85.05

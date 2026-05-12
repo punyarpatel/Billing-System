@@ -1,0 +1,14 @@
+RETAIL SHOP
+Invoice ID: INV_20251029_223242_A5CEBC2F
+Date: 2025-10-29 22:32:42
+----------------------------------------
+Code     Name                 Qty     Unit     Total
+P1001    Blue Pen               1    12.50     12.50
+P1003    Stapler                1   150.00    150.00
+----------------------------------------
+Subtotal: 162.50
+Discount: 0.00
+Tax: 19.50
+Grand Total: 182.00
+----------------------------------------
+Thank you for shopping!

@@ -1,0 +1,10 @@
+InvoiceID,INV_20251029_215910_927B26D7
+Date,2025-10-29 21:59:10
+
+Code,Name,Qty,UnitPrice,Subtotal
+P1001,Blue Pen,5,12.50,62.50
+
+Subtotal,62.50
+Discount,0.00
+Tax,7.50
+GrandTotal,70.00

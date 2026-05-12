@@ -1,0 +1,10 @@
+InvoiceID,INV_20251029_215847_5A3C7BFE
+Date,2025-10-29 21:58:47
+
+Code,Name,Qty,UnitPrice,Subtotal
+P1002,Notebook A4,4,55.00,220.00
+
+Subtotal,220.00
+Discount,0.00
+Tax,26.40
+GrandTotal,246.40

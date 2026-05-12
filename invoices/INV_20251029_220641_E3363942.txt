@@ -1,0 +1,17 @@
+RETAIL SHOP
+Invoice ID: INV_20251029_220641_E3363942
+Date: 2025-10-29 22:06:41
+----------------------------------------
+Code     Name                 Qty     Unit     Total
+P1004    Highlighter (Set)      1    40.00     40.00
+P1003    Stapler                1   150.00    150.00
+P1001    Blue Pen               3    12.50     37.50
+P1005    Calculator             1   450.00    450.00
+P1006    Pendrive(32GB)         1   500.00    500.00
+----------------------------------------
+Subtotal: 1177.50
+Discount: 0.00
+Tax: 141.30
+Grand Total: 1318.80
+----------------------------------------
+Thank you for shopping!

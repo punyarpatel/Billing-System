@@ -1,0 +1,13 @@
+RETAIL SHOP
+Invoice ID: INV_20251029_221518_CBAA4E9E
+Date: 2025-10-29 22:15:18
+----------------------------------------
+Code     Name                 Qty     Unit     Total
+P1007    Fevicol               71    10.00    710.00
+----------------------------------------
+Subtotal: 710.00
+Discount: 71.00
+Tax: 31.95
+Grand Total: 670.95
+----------------------------------------
+Thank you for shopping!

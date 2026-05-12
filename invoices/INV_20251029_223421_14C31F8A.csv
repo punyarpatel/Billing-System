@@ -1,0 +1,11 @@
+InvoiceID,INV_20251029_223421_14C31F8A
+Date,2025-10-29 22:34:21
+
+Code,Name,Qty,UnitPrice,Subtotal
+P1003,Stapler,1,150.00,150.00
+P1004,Highlighter (Set),1,40.00,40.00
+
+Subtotal,190.00
+Discount,0.00
+Tax,22.80
+GrandTotal,212.80

@@ -1,0 +1,10 @@
+InvoiceID,INV_20251029_222959_66462BDF
+Date,2025-10-29 22:29:59
+
+Code,Name,Qty,UnitPrice,Subtotal
+P1004,Highlighter (Set),2,40.00,80.00
+
+Subtotal,80.00
+Discount,0.00
+Tax,9.60
+GrandTotal,89.60

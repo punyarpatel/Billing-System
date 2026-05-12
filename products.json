@@ -1,0 +1,44 @@
+[
+  {
+    "code": "P1001",
+    "name": "Blue Pen",
+    "price": 12.5,
+    "stock": 79
+  },
+  {
+    "code": "P1002",
+    "name": "Notebook A4",
+    "price": 55.0,
+    "stock": 61
+  },
+  {
+    "code": "P1003",
+    "name": "Stapler",
+    "price": 150.0,
+    "stock": 26
+  },
+  {
+    "code": "P1004",
+    "name": "Highlighter (Set)",
+    "price": 40.0,
+    "stock": 54
+  },
+  {
+    "code": "P1005",
+    "name": "Calculator",
+    "price": 450.0,
+    "stock": 13
+  },
+  {
+    "code": "P1006",
+    "name": "Pendrive(32GB)",
+    "price": 500.0,
+    "stock": 89
+  },
+  {
+    "code": "P1007",
+    "name": "Fevicol",
+    "price": 10.0,
+    "stock": 0
+  }
+]

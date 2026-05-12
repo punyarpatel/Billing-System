@@ -1,0 +1,13 @@
+RETAIL SHOP
+Invoice ID: INV_20251103_182821_90A6BAE4
+Date: 2025-11-03 18:28:21
+----------------------------------------
+Code     Name                 Qty     Unit     Total
+P1001    Blue Pen               2    12.50     25.00
+----------------------------------------
+Subtotal: 25.00
+Discount: 0.00
+Tax: 3.00
+Grand Total: 28.00
+----------------------------------------
+Thank you for shopping!

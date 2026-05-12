@@ -1,0 +1,10 @@
+InvoiceID,INV_20251103_183120_8B26BF4E
+Date,2025-11-03 18:31:20
+
+Code,Name,Qty,UnitPrice,Subtotal
+P1004,Highlighter (Set),1,40.00,40.00
+
+Subtotal,40.00
+Discount,0.00
+Tax,4.80
+GrandTotal,44.80

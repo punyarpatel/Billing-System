@@ -1,0 +1,13 @@
+RETAIL SHOP
+Invoice ID: INV_20251103_182805_A18A88DB
+Date: 2025-11-03 18:28:05
+----------------------------------------
+Code     Name                 Qty     Unit     Total
+P1002    Notebook A4            2    55.00    110.00
+----------------------------------------
+Subtotal: 110.00
+Discount: 0.00
+Tax: 13.20
+Grand Total: 123.20
+----------------------------------------
+Thank you for shopping!

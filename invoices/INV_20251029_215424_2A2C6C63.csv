@@ -1,0 +1,11 @@
+InvoiceID,INV_20251029_215424_2A2C6C63
+Date,2025-10-29 21:54:24
+
+Code,Name,Qty,UnitPrice,Subtotal
+P1001,Blue Pen,3,12.50,37.50
+P1002,Notebook A4,7,55.00,385.00
+
+Subtotal,422.50
+Discount,0.00
+Tax,50.70
+GrandTotal,473.20
